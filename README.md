@@ -1,7 +1,7 @@
 # Prowider mini lead distribution (Next.js + PostgreSQL)
 
-Live demo: ADD-LINK-HERE
-Repository: ADD-LINK-HERE
+Live demo: https://provider-chi-livid.vercel.app
+Repository: https://github.com/sujalraut16/provider
 
 Pages: `/request-service`, `/dashboard`, `/test-tools` (needs the admin key).
 
