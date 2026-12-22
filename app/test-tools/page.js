@@ -14,7 +14,8 @@ export default function Page() {
       setOut(JSON.stringify(await r.json(), null, 2));
     } catch { setOut('Request failed'); }
   };
-  return <><h1>Test tools</h1><input type="password" placeholder="Admin key" value={key} onChange={e => setKey(e.target.value)} />{' '}
-    <select value={providerId} onChange={e => setId(Number(e.target.value))}>{providers.map(({ id }) => <option key={id} value={id}>{providerLabel(id)}</option>)}</select>
+  return <><h1>Test tools</h1><div className="test-tools-controls">
+    <label><span>Admin key</span><input type="password" placeholder="Enter admin key" value={key} onChange={e => setKey(e.target.value)} /></label>
+    <label><span>Provider</span><select value={providerId} onChange={e => setId(Number(e.target.value))}>{providers.map(({ id }) => <option key={id} value={id}>{providerLabel(id)}</option>)}</select></label></div>
     <div className="test-tools-buttons">{buttons.map(([label, a, n]) => <button key={label} onClick={() => run(a, n)}>{label}</button>)}</div><pre>{out}</pre></>;
 }
