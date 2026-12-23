@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#f8fafc"/>
+  <rect width="1280" height="72" fill="#fff"/>
+  <text x="64" y="46" font-family="Arial" font-size="26" font-weight="700" fill="#0f172a">CostLens</text>
+  <text x="64" y="128" font-family="Arial" font-size="34" font-weight="700" fill="#0f172a">Here is where your LLM spend can go.</text>
+  <rect x="64" y="168" width="350" height="150" rx="24" fill="#fff" stroke="#e2e8f0"/>
+  <text x="88" y="210" font-family="Arial" font-size="18" fill="#64748b">Current monthly spend</text>
+  <text x="88" y="278" font-family="Arial" font-size="44" font-weight="700" fill="#0f172a">$4,100</text>
+  <rect x="438" y="168" width="350" height="150" rx="24" fill="#fff" stroke="#e2e8f0"/>
+  <text x="462" y="210" font-family="Arial" font-size="18" fill="#64748b">Optimized monthly spend</text>
+  <text x="462" y="278" font-family="Arial" font-size="44" font-weight="700" fill="#047857">$1,200</text>
+  <rect x="812" y="168" width="404" height="150" rx="24" fill="#fff" stroke="#e2e8f0"/>
+  <text x="836" y="210" font-family="Arial" font-size="18" fill="#64748b">Annual savings</text>
+  <text x="836" y="278" font-family="Arial" font-size="44" font-weight="700" fill="#0f172a">$34,800</text>
+  <rect x="64" y="350" width="1152" height="254" rx="24" fill="#fff" stroke="#e2e8f0"/>
+  <text x="96" y="398" font-family="Arial" font-size="22" font-weight="700" fill="#0f172a">Savings lever chart</text>
+  <rect x="96" y="442" width="440" height="20" rx="10" fill="#10b981"/>
+  <rect x="96" y="484" width="330" height="20" rx="10" fill="#06b6d4"/>
+  <rect x="96" y="526" width="250" height="20" rx="10" fill="#6366f1"/>
+  <text x="558" y="458" font-family="Arial" font-size="18" fill="#334155">Downgrade</text>
+  <text x="558" y="500" font-family="Arial" font-size="18" fill="#334155">Caching</text>
+  <text x="558" y="542" font-family="Arial" font-size="18" fill="#334155">Batch</text>
+</svg>

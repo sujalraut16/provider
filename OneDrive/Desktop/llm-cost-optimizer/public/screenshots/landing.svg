@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#f8fafc"/>
+  <rect width="1280" height="72" fill="#fff"/>
+  <text x="64" y="46" font-family="Arial" font-size="26" font-weight="700" fill="#0f172a">CostLens</text>
+  <rect x="64" y="132" width="680" height="76" rx="38" fill="#d1fae5"/>
+  <text x="96" y="178" font-family="Arial" font-size="24" font-weight="700" fill="#047857">Free LLM cost optimizer</text>
+  <text x="64" y="270" font-family="Arial" font-size="52" font-weight="700" fill="#0f172a">Find the cheaper model</text>
+  <text x="64" y="330" font-family="Arial" font-size="52" font-weight="700" fill="#0f172a">without sacrificing the job.</text>
+  <rect x="64" y="390" width="1120" height="244" rx="28" fill="#fff" stroke="#e2e8f0"/>
+  <text x="96" y="438" font-family="Arial" font-size="18" font-weight="700" fill="#047857">PLAIN-ENGLISH INTAKE</text>
+  <rect x="96" y="468" width="760" height="112" rx="18" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="120" y="510" font-family="Arial" font-size="18" fill="#64748b">We run a support bot on GPT-4-class models...</text>
+  <rect x="894" y="468" width="226" height="54" rx="14" fill="#059669"/>
+  <text x="946" y="503" font-family="Arial" font-size="18" font-weight="700" fill="#fff">Extract workload</text>
+</svg>
